@@ -67,7 +67,7 @@ export class Settings implements SettingsStruct {
     this.#i18nLang = settings.i18nLang || LANGUAGE_DEFAULT;
     this.#icon = settings.icon || ICON_DEFAULT;
     this.#locking = settings.locking || LOCKING_DEFAULT;
-    this.#metadataUp = withDefault(METADATA_UP, settings.storage, METADATA_UP_DEFAULT);
+    this.#metadataUp = withDefault(METADATA_UP, settings.metadataUp, METADATA_UP_DEFAULT);
     this.#notification = settings.notification || NOTIFICATION_DEFAULT;
     this.#prefix = isUndefined(settings.prefix) ? PREFIX_DEFAULT : settings.prefix;
     this.#storage = withDefault(STORAGE, settings.storage, STORAGE_DEFAULT);
